@@ -1,29 +1,19 @@
 import React from 'react';
 
-const WhatsAppIcon = () => (
-  <svg
-    xmlns="http://www.w3.org/2000/svg"
-    viewBox="0 0 48 48"
-    width="32px"
-    height="32px"
-    fill="white"
-  >
-    <path
-      d="M38.61,34.341c-1.486-0.742-8.799-4.342-10.16-4.842c-1.36-0.5-2.348-0.742-3.336,0.742 c-0.988,1.486-3.853,4.842-4.74,5.83c-0.887,0.988-1.775,1.113-3.261,0.37c-1.486-0.742-6.225-2.31-11.857-7.303 c-4.38-3.888-7.364-8.718-8.588-10.204c-1.223-1.486-0.124-2.302,0.618-3.045c0.686-0.686,1.486-1.775,2.228-2.663 c0.742-0.887,0.988-1.486,1.486-2.474c0.5-0.988,0.247-1.86-0.124-2.602c-0.37-0.742-3.336-8.024-4.559-10.966 C4.188,1.969,2.828,1.844,1.84,1.844c-0.825,0-1.775,0.247-2.662,1.235c-0.887,0.988-3.399,3.313-3.399,8.087 c0,4.774,3.462,9.375,3.959,10.062c0.497,0.686,6.974,11.143,17.15,15.066c8.412,3.26,10.16,2.602,11.984,2.474 c1.825-0.124,5.829-2.373,6.641-4.681C41.1,36.712,41.1,35.352,40.1,34.852C39.615,34.602,39.61,34.577,38.61,34.341z"
-    />
-  </svg>
-);
-
 export const ChatBot: React.FC = () => {
   return (
     <a
       href="https://wa.me/2348072263264"
       target="_blank"
       rel="noopener noreferrer"
-      className="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-lg hover:bg-[#1DA851] transition transform hover:scale-105 flex items-center justify-center"
+      className="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-3 rounded-full shadow-lg hover:bg-[#1DA851] transition transform hover:scale-105 flex items-center justify-center"
       aria-label="Chat on WhatsApp"
     >
-      <WhatsAppIcon />
+      <img 
+        src="https://i.ibb.co/Cs06Z64z/whatsapp-2.png" 
+        alt="WhatsApp"
+        className="w-8 h-8"
+      />
     </a>
   );
 };

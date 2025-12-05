@@ -192,7 +192,7 @@ const Footer: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-5 gap-8 mb-12">
           {/* Company Info */}
           <div className="md:col-span-1">
-            <h3 className="font-heading text-lg font-bold text-accent mb-4">SLEM MULTI SERVICE LTD</h3>
+            <h3 className="font-heading text-lg font-bold text-accent mb-4">SLEM MULTI SERVICE NIG. LTD</h3>
             <p className="text-gray-400 text-sm mb-4">
               Leading provider of premium construction materials and logistics services in Nigeria.
             </p>
